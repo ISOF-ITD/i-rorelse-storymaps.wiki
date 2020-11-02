@@ -23,6 +23,7 @@ Det är bäst att alltid börja med att klicka på *Stories* först och ändra a
 | Title    | Berättelsens rubrik      |
 | Subtitle | Berättelsens underrubrik |
 |Basemap Tiles| Vilken bakgrundskarta ska användas? Exempel på möjliga kartor finns på [https://leaflet-extras.github.io/leaflet-providers/preview/](https://leaflet-extras.github.io/leaflet-providers/preview/) |
+| **Advanced** | |
 | Author Name, Author Email or Website | Uppgifterna används i det nedre högra hörnet på kartan |
 | Narrative Background Color, Narrative Text Color, Narrative Link Color, Active Chapter Background Color | Specialfärginställningar för alla kapitel resp. det aktiva kapitlet |
 | Media Container Height | Bildernas (om bilder används) maximala höjd i pixlar. 200 är standard |
