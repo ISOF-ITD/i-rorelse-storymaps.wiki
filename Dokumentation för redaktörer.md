@@ -18,7 +18,8 @@ Det är bäst att alltid börja med att klicka på **Stories** först och ändra
 ![](https://vcs.its.uu.se/isof-devs/i-rorelse-storymaps/raw/master/wiki-images/002.PNG)
 
 ## Story - formulär
-
+| | |
+|----------|--------------------------|
 | Title    | Berättelsens rubrik      |
 | Subtitle | Berättelsens underrubrik |
 
