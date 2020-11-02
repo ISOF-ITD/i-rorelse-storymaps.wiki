@@ -1,1 +1,15 @@
-Test
+Allt innehåll för "I rörelse" kan ändras med hjälp av DjangoAdmin-verkyget: /admin/
+
+Strukturen i DjangoAdmin återspeglar strukturen i användargränssnittet. Strukturen ser ut såhär:
+
+```
+|- Stories
+   |- Chapters
+      |- Markers
+```
+
+En story (t.ex. Berättelsen av Areej) innehåller flera kapitel/chapters. Ett kapitel är en "station" på kartan med ett visst stycke text. Ett kapitel kan defineras med noll, en eller flera "markers" dvs. punkter på kartan. Om ett kapitel inte har några markers, så måste den innehålla minst ett *område* (GEOJson-Overlay), t.ex. ett land.
+
+Det är bäst att alltid börja med att klicka på **Stories** först och ändra allt därifrån, även *chapters* och *markers*:
+
+![](https://vcs.its.uu.se/isof-devs/i-rorelse-storymaps/raw/master/wiki-images/001.PNG)
