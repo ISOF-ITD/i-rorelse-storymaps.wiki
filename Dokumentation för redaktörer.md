@@ -1,4 +1,4 @@
-Allt innehåll för "I rörelse" kan ändras med hjälp av DjangoAdmin-verkyget: /admin/
+Allt innehåll för "I rörelse" kan ändras med hjälp av DjangoAdmin-verkyget: /admin/i_rorelse/
 
 Strukturen i DjangoAdmin återspeglar strukturen i användargränssnittet. Strukturen ser ut såhär:
 
@@ -16,3 +16,9 @@ Det är bäst att alltid börja med att klicka på **Stories** först och ändra
 
 Ändra en befintlig *story* eller lägg till en ny:
 ![](https://vcs.its.uu.se/isof-devs/i-rorelse-storymaps/raw/master/wiki-images/002.PNG)
+
+## Story - formulär
+
+| Title    | Berättelsens rubrik      |
+| Subtitle | Berättelsens underrubrik |
+
