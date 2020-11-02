@@ -3,14 +3,14 @@ Allt innehåll för "I rörelse" kan ändras med hjälp av DjangoAdmin-verkyget:
 Strukturen i DjangoAdmin återspeglar strukturen i användargränssnittet. Strukturen ser ut såhär:
 
 ```
-|- Stories (t.ex. "Areej", "Anders Nilsson", "Kenneth", ...)
-   |- Chapters (t.ex. "Flytten till Göteborg", "De va bestämt att ja skulle ta över farmen", ...)
-      |- Markers (t.ex. "Syrien", "Järpen", "Sydney", "Kapstaden", "Göteborg", "Minnesota")
+|- Stories ("Berättelser", t.ex. "Areej", "Anders Nilsson", "Kenneth", ...)
+   |- Chapters ("Kapitel", t.ex. "Flytten till Göteborg", "De va bestämt att ja skulle ta över farmen", ...)
+      |- Markers ("Markörer", t.ex. "Syrien", "Järpen", "Sydney", "Kapstaden", "Göteborg", "Minnesota")
 ```
 
-En story (t.ex. Berättelsen av Areej) innehåller flera kapitel/chapters. Ett kapitel är en "station" på kartan med ett visst stycke text. Ett kapitel kan defineras med noll, en eller flera "markers" dvs. punkter på kartan. Om ett kapitel inte har några markers, så måste den innehålla minst ett *område* (GEOJson-Overlay), t.ex. ett land.
+En story (t.ex. Berättelsen av Areej) innehåller flera kapitel/chapters. Ett kapitel är en "station" på kartan med ett visst stycke text. Ett kapitel kan defineras med noll, en eller flera *markers* dvs. markörer/punkter på kartan. Om ett kapitel inte har några markers, så måste den innehålla minst ett *område* (GEOJson-Overlay), t.ex. ett land.
 
-Det är bäst att alltid börja med att klicka på **Stories** först och ändra allt därifrån, även *chapters* och *markers*:
+Det är bäst att alltid börja med att klicka på *Stories* först och ändra allt därifrån, även *chapters* och *markers*:
 
 ![](https://vcs.its.uu.se/isof-devs/i-rorelse-storymaps/raw/master/wiki-images/001.PNG)
 
@@ -18,9 +18,19 @@ Det är bäst att alltid börja med att klicka på **Stories** först och ändra
 ![](https://vcs.its.uu.se/isof-devs/i-rorelse-storymaps/raw/master/wiki-images/002.PNG)
 
 ## Story - formulär
-| Fält     | Förklaring, exempel      |
+| Fält     | Förklaring      |
 |----------|--------------------------|
 | Title    | Berättelsens rubrik      |
 | Subtitle | Berättelsens underrubrik |
 |Basemap Tiles| Vilken bakgrundskarta ska användas? Exempel på möjliga kartor finns på [https://leaflet-extras.github.io/leaflet-providers/preview/](https://leaflet-extras.github.io/leaflet-providers/preview/) |
+| Author Name, Author Email or Website | Uppgifterna används i det nedre högra hörnet på kartan |
+| Narrative Background Color, Narrative Text Color, Narrative Link Color, Active Chapter Background Color | Specialfärginställningar för alla kapitel resp. det aktiva kapitlet |
+| Media Container Height | Bildernas (om bilder används) maximala höjd i pixlar. 200 är standard |
+| Pixels after final chapter | Tomrum efter sista kapitlet |
+
+## Chapters - formulär
+
+De olika kapitlen kan läggas till och ändras direkt här i varje story, utan att behöva navigera bort från en berättelse. OBS: För markörerna: Först kan du bara definiera namnen på markörerna och senare ange exakt position (se "markers" i tabellen).
+
+| Fält | Förklaring |
 
