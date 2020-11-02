@@ -34,4 +34,13 @@ Det är bäst att alltid börja med att klicka på *Stories* först och ändra a
 De olika kapitlen kan läggas till och ändras direkt här i varje story, utan att behöva navigera bort från en berättelse. OBS: För markörerna: Först kan du bara definiera namnen på markörerna och senare ange exakt position (se "markers" i tabellen).
 
 | Fält | Förklaring |
-
+|------|------------|
+|Title | Kapitlets rubrik |
+| Description | Kapitltets text |
+| **Media** | Lägg till en bild eller en film i kapitlet |
+| **Advanced** | |
+| Zoom | Zoom-värde, från 0 (hela jorden) och uppåt, dvs ju närmare marken desto högre värde. Behövs bara om kapitlet bara har **en** markör. Annars beräknas zoom-nivån automatiskt genom att zooma in på det högsta värdet där alla markörer/overlays fortfarande är synliga. |
+| Overlay | Här går det att lägga en karta över bakgrundskartan, t.ex. en historisk stadsplan (t.ex. från [mapwarper.net](https://mapwarper.net) eller bara en annan Basemap (se avsnitt **Basemap Tiles** i **Chapter**-tabellen. |
+| Overlay transparency | Hur transparent ska overlay vara? Värde mellan 0 och 1 |
+| GeoJSON Overlay | Markera ett land eller flera länder på kartan. Listan ska vara på engelska (eller använda landskoder), det går också bra att använda namn på US-stater. Några exempel: `Syria, Saudi arabia, SE` (Syrien, Saudi Arabien, Sverige), `Spain` (Spanien), `CAN,Minnesota` (Kanada, Minnesota) |
+| GeoJSON Feature Properties | styling på GeoJSON Overlay. exempel: `weight:5; fillColor:orange` |
