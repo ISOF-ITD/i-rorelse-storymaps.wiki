@@ -5,7 +5,7 @@ Strukturen i DjangoAdmin återspeglar strukturen i användargränssnittet. Struk
 ```
 |- Stories (t.ex. "Areej", "Anders Nilsson", "Kenneth", ...)
    |- Chapters (t.ex. "Flytten till Göteborg", "De va bestämt att ja skulle ta över farmen", ...)
-      |- Markers (t.ex. "Syrien", "Järpen", "Sydney till Kapstaden", "Göteborg", ...)
+      |- Markers (t.ex. "Syrien", "Järpen", "Sydney", "Kapstaden", "Göteborg", "Minnesota")
 ```
 
 En story (t.ex. Berättelsen av Areej) innehåller flera kapitel/chapters. Ett kapitel är en "station" på kartan med ett visst stycke text. Ett kapitel kan defineras med noll, en eller flera "markers" dvs. punkter på kartan. Om ett kapitel inte har några markers, så måste den innehålla minst ett *område* (GEOJson-Overlay), t.ex. ett land.
