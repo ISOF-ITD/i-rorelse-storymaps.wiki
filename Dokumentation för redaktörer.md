@@ -18,8 +18,9 @@ Det är bäst att alltid börja med att klicka på **Stories** först och ändra
 ![](https://vcs.its.uu.se/isof-devs/i-rorelse-storymaps/raw/master/wiki-images/002.PNG)
 
 ## Story - formulär
-| | |
+| Fält     | Förklaring, exempel      |
 |----------|--------------------------|
 | Title    | Berättelsens rubrik      |
 | Subtitle | Berättelsens underrubrik |
+|Basemap Tiles| Vilken bakgrundskarta ska användas? Exempel på möjliga kartor finns på [https://leaflet-extras.github.io/leaflet-providers/preview/](https://leaflet-extras.github.io/leaflet-providers/preview/) |
 
