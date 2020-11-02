@@ -15,7 +15,8 @@ Det är bäst att alltid börja med att klicka på *Stories* först och ändra a
 ![](https://github.com/ISOF-ITD/i-rorelse-storymaps/raw/master/wiki-images/001.PNG)
 
 Ändra en befintlig *story* eller lägg till en ny:
-![](hhttps://github.com/ISOF-ITD/i-rorelse-storymaps/raw/master/wiki-images/002.PNG)
+
+![](https://github.com/ISOF-ITD/i-rorelse-storymaps/raw/master/wiki-images/002.PNG)
 
 ## Story - formulär
 | Fält     | Förklaring      |
