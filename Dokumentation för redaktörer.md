@@ -13,3 +13,6 @@ En story (t.ex. Berättelsen av Areej) innehåller flera kapitel/chapters. Ett k
 Det är bäst att alltid börja med att klicka på **Stories** först och ändra allt därifrån, även *chapters* och *markers*:
 
 ![](https://vcs.its.uu.se/isof-devs/i-rorelse-storymaps/raw/master/wiki-images/001.PNG)
+
+Ändra en befintlig *story* eller lägg till en ny:
+![](https://vcs.its.uu.se/isof-devs/i-rorelse-storymaps/raw/master/wiki-images/002.PNG)
