@@ -1,3 +1,3 @@
 # I rörelse - dokumentation
 
-[Dokumentation för redaktörer](dokumentation-för-redaktörer)
+[Dokumentation för redaktörer](wiki/editorial-system)
