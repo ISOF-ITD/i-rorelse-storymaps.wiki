@@ -1,4 +1,4 @@
-Allt innehåll för "I rörelse" kan ändras med hjälp av DjangoAdmin-verkyget: /admin/i_rorelse/
+Allt innehåll för "I rörelse" kan ändras med hjälp av DjangoAdmin-verkyget: Adressen är **/admin/i_rorelse/**
 
 Strukturen i DjangoAdmin återspeglar strukturen i användargränssnittet. Strukturen ser ut såhär:
 
@@ -8,7 +8,7 @@ Strukturen i DjangoAdmin återspeglar strukturen i användargränssnittet. Struk
       |- Markers ("Markörer", t.ex. "Syrien", "Järpen", "Sydney", "Kapstaden", "Göteborg", "Minnesota")
 ```
 
-En story (t.ex. Berättelsen av Areej) innehåller flera kapitel/chapters. Ett kapitel är en "station" på kartan med ett visst stycke text. Ett kapitel kan defineras med noll, en eller flera *markers* dvs. markörer/punkter på kartan. Om ett kapitel inte har några markers, så måste den innehålla minst ett *område* (GEOJson-Overlay), t.ex. ett land.
+En story (t.ex. Berättelsen av Areej) innehåller flera kapitel/chapters. Ett kapitel är en "station" på kartan med ett visst stycke text. Ett kapitel kan defineras med noll, en eller flera *markers* dvs. markörer/punkter på kartan. Om ett kapitel inte har några markers, så måste den innehålla minst ett *område* (GeoJSON-Overlay), t.ex. ett land.
 
 Det är bäst att alltid börja med att klicka på *Stories* först och ändra allt därifrån, även *chapters* och *markers*:
 
