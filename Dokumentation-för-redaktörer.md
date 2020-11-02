@@ -19,6 +19,7 @@ Det är bäst att alltid börja med att klicka på *Stories* först och ändra a
 ![](https://github.com/ISOF-ITD/i-rorelse-storymaps/raw/master/wiki-images/002.PNG)
 
 ## Story - formulär
+
 | Fält     | Förklaring      |
 |----------|--------------------------|
 | Title    | Berättelsens rubrik      |
@@ -46,6 +47,11 @@ De olika kapitlen kan läggas till och ändras direkt här i varje story, utan a
 | GeoJSON Overlay | Markera ett land eller flera länder på kartan. Listan ska vara på engelska (eller använda landskoder), det går också bra att använda namn på US-stater. Några exempel: `Syria, Saudi arabia, SE` (Syrien, Saudi Arabien, Sverige), `Spain` (Spanien), `CAN,Minnesota` (Kanada, Minnesota) |
 | GeoJSON Feature Properties | styling på GeoJSON Overlay. exempel: `weight:5; fillColor:orange` |
 | **Markers** | För att lägga till en eller flera markörer, lägg först till önskad antal markörer och skriv in namnen på markörerna (t.ex. ortsnamn), sedan klicka på "spara och fortsätt redigera" längst ner på sidan. Efter det är det möjligt att lägga till markörernas position genom att klicka på "Ändra": ![](https://github.com/ISOF-ITD/i-rorelse-storymaps/raw/master/wiki-images/004.PNG) <br/> |
+
+## Markers - formulär
+
+| Fält | Förklaring |
+|------|------------|
 | Location name | Namn på markören |
 | Location | Markörens position på kartan (Longitude och latitude). Använd sökfältet och/eller kartan för att placera markören på kartan. |
 | Style | möjliga värden:<br/> `Location` Markören visas på kartan tillsammans med namnet på markören (från fältet *Location name* <br/> `Plain` Endast markören visas på kartan utan etikett <br/> `Hidden`: Ingen markör visas, men kartan centreras ändå till den valda punkten. |
