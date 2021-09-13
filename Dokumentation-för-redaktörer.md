@@ -39,7 +39,7 @@ De olika kapitlen kan läggas till och ändras direkt här i varje story, utan a
 |------|------------|
 |Title | Kapitlets rubrik |
 | Description | Kapitltets text |
-| **Media** | Lägg till en bild eller en film i kapitlet |
+| **Media** | Lägg till en bild eller en film i kapitlet. Bilder laddas upp i Mediaflow, länken till bilden klistras in här. |
 | **Advanced** | |
 | Zoom | Zoom-värde, från 0 (hela jorden) och uppåt, dvs ju närmare marken desto högre värde. Behövs bara om kapitlet bara har **en** markör. Annars beräknas zoom-nivån automatiskt genom att zooma in på det högsta värdet där alla markörer/overlays fortfarande är synliga. |
 | Overlay | Här går det att lägga en karta över bakgrundskartan, t.ex. en historisk stadsplan (t.ex. från [mapwarper.net](https://mapwarper.net/maps/geosearch) eller bara en annan Basemap (se avsnitt **Basemap Tiles** i **Chapter**-tabellen). <br/> Måste vara i formatet `https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png`. |
