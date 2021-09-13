@@ -24,7 +24,7 @@ Det är bäst att alltid börja med att klicka på *Stories* först och ändra a
 |----------|--------------------------|
 | Title    | Berättelsens rubrik      |
 | Subtitle | Berättelsens underrubrik |
-|Basemap Tiles| Vilken bakgrundskarta ska användas? Exempel på möjliga kartor finns på [https://leaflet-extras.github.io/leaflet-providers/preview/](https://leaflet-extras.github.io/leaflet-providers/preview/) |
+|Basemap Tiles| Vilken bakgrundskarta ska användas? Exempel på möjliga kartor finns på [https://leaflet-extras.github.io/leaflet-providers/preview/](https://leaflet-extras.github.io/leaflet-providers/preview/) <br/> Måste vara i formatet `https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png`|
 | **Advanced** | |
 | Author Name, Author Email or Website | Uppgifterna används i det nedre högra hörnet på kartan |
 | Narrative Background Color, Narrative Text Color, Narrative Link Color, Active Chapter Background Color | Specialfärginställningar för alla kapitel resp. det aktiva kapitlet |
@@ -42,7 +42,7 @@ De olika kapitlen kan läggas till och ändras direkt här i varje story, utan a
 | **Media** | Lägg till en bild eller en film i kapitlet |
 | **Advanced** | |
 | Zoom | Zoom-värde, från 0 (hela jorden) och uppåt, dvs ju närmare marken desto högre värde. Behövs bara om kapitlet bara har **en** markör. Annars beräknas zoom-nivån automatiskt genom att zooma in på det högsta värdet där alla markörer/overlays fortfarande är synliga. |
-| Overlay | Här går det att lägga en karta över bakgrundskartan, t.ex. en historisk stadsplan (t.ex. från [mapwarper.net](https://mapwarper.net) eller bara en annan Basemap (se avsnitt **Basemap Tiles** i **Chapter**-tabellen). |
+| Overlay | Här går det att lägga en karta över bakgrundskartan, t.ex. en historisk stadsplan (t.ex. från [mapwarper.net](https://mapwarper.net/maps/geosearch) eller bara en annan Basemap (se avsnitt **Basemap Tiles** i **Chapter**-tabellen). <br/> Måste vara i formatet `https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png`. |
 | Overlay transparency | Hur transparent ska overlay vara? Värde mellan 0 och 1 |
 | GeoJSON Overlay | Markera ett land eller flera länder på kartan. Listan ska vara på engelska (eller använda landskoder), det går också bra att använda namn på US-stater. Några exempel: `Syria, Saudi arabia, SE` (Syrien, Saudi Arabien, Sverige), `Spain` (Spanien), `CAN,Minnesota` (Kanada, Minnesota) |
 | GeoJSON Feature Properties | styling på GeoJSON Overlay. exempel: `weight:5; fillColor:orange` |
