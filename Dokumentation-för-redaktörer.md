@@ -38,7 +38,7 @@ De olika kapitlen kan läggas till och ändras direkt här i varje story, utan a
 | Fält | Förklaring |
 |------|------------|
 |Title | Kapitlets rubrik |
-| Description | Kapitltets text |
+| Description | Kapitlets text |
 | **Media** | Lägg till en bild eller en film i kapitlet. Bilder laddas upp till bildarkivet i SiteVision, länken till bilden klistras in här. |
 | **Advanced** | |
 | Zoom | Zoom-värde, från 0 (hela jorden) och uppåt, dvs ju närmare marken desto högre värde. Behövs bara om kapitlet bara har **en** markör. Annars beräknas zoom-nivån automatiskt genom att zooma in på det högsta värdet där alla markörer/overlays fortfarande är synliga. |
