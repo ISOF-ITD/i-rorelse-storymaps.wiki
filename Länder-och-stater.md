@@ -1,6 +1,9 @@
 # Möjliga värden för GeoJSON Overlay
 
-## Länder
+* [Länder](#länder)
+* [US-stater](#us-stater)
+
+## <a name="länder">Länder</a>
 
 ```
 "Aruba", "ABW", "AW" 
@@ -261,7 +264,7 @@
 "Zimbabwe", "ZWE", "ZW" 
 ```
 
-## US-stater
+## <a name="us-stater">US-stater</a>
 
 ```
 "Alabama"
