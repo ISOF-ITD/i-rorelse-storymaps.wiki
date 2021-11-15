@@ -25,6 +25,7 @@ Det är bäst att alltid börja med att klicka på *Stories* först och ändra a
 | Title    | Berättelsens rubrik      |
 | Subtitle | Berättelsens underrubrik |
 |Basemap Tiles| Vilken bakgrundskarta ska användas? Exempel på möjliga kartor finns på [https://leaflet-extras.github.io/leaflet-providers/preview/](https://leaflet-extras.github.io/leaflet-providers/preview/) <br/> Måste vara i formatet `https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png`|
+|Draft| Det går att lägga till status "draft" på en berättelse. Då visas den inte på startsidan. Man kan fortfarande titta på berättelsen om man skriver in dess adress direkt i adressraden. Adressen genereras utifrån berättelsens **Title**, stora bokstäver blir små, mellanslag blir till streck (`-`) och andra tecken tas bort (t.ex `(`,`)` ), `åöäü` blir `aoau`.|
 | **Advanced** | |
 | Author Name, Author Email or Website | Uppgifterna används i det nedre högra hörnet på kartan |
 | Narrative Background Color, Narrative Text Color, Narrative Link Color, Active Chapter Background Color | Specialfärginställningar för alla kapitel resp. det aktiva kapitlet |
