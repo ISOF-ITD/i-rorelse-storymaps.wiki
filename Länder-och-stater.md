@@ -264,7 +264,7 @@
 "Zimbabwe", "ZWE", "ZW" 
 ```
 
-## <a name="länder1938">Länder</a>
+## <a name="länder1938">Länder - historiska gränser 1938</a>
 
 ```text
 "Soviet Union1938", "SUN1938", "SU38" 
