@@ -6,7 +6,7 @@
 
 ## <a name="länder">Länder</a>
 
-```
+```text
 "Aruba", "ABW", "AW" 
 "Afghanistan", "AFG", "AF" 
 "Angola", "AGO", "AO" 
@@ -266,7 +266,7 @@
 
 ## <a name="länder1938">Länder</a>
 
-```
+```text
 "Soviet Union1938", "SUN1938", "SU38" 
 "Austria1938", "AUT1938", "AT38" 
 "Germany1938", "DEU1938", "DE38" 
@@ -310,7 +310,7 @@
 
 ## US-stater
 
-```
+```text
 "Alabama"
 "Alaska"
 "Arizona"
