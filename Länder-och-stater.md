@@ -1,7 +1,7 @@
 # Möjliga värden för GeoJSON Overlay
 
 * [Länder](#länder)
-* [Länder - historiska gränser 1938](#länder1938)
+* [Länder - historiska gränser 1938](#länder---historiska-gränser-1938)
 * [US-stater](#us-stater)
 
 ## <a name="länder">Länder</a>
@@ -264,7 +264,7 @@
 "Zimbabwe", "ZWE", "ZW" 
 ```
 
-## <a name="länder1938">Länder - historiska gränser 1938</a>
+## <a name="länder---historiska-gränser-1938">Länder - historiska gränser 1938</a>
 
 ```text
 "Soviet Union1938", "SUN1938", "SU38" 
