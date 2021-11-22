@@ -1,6 +1,7 @@
 # Möjliga värden för GeoJSON Overlay
 
 * [Länder](#länder)
+* [Länder - historiska gränser 1938](#länder1938)
 * [US-stater](#us-stater)
 
 ## <a name="länder">Länder</a>
@@ -261,6 +262,11 @@
 "South Africa", "ZAF", "ZA" 
 "Zambia", "ZMB", "ZM" 
 "Zimbabwe", "ZWE", "ZW" 
+```
+
+## <a name="länder1938">Länder</a>
+
+```
 "Soviet Union1938", "SUN1938", "SU38" 
 "Austria1938", "AUT1938", "AT38" 
 "Germany1938", "DEU1938", "DE38" 
